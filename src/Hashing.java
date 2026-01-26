@@ -1,7 +1,8 @@
 import java.util.Scanner;
 public class Hashing
 { public static void main(String[] args)
-    {Scanner sc=new Scanner(System.in);
+    {
+        Scanner sc=new Scanner(System.in);
         //taking array elements from user
         int n;//size of the array
         System.out.println("Enter the size of the array");
